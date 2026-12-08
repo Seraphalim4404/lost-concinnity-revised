@@ -1,10 +1,11 @@
-package FORGOTTEN.content.statuses;
+package FORGOTTEN.content;
 
+import FORGOTTEN.content.type.LCCustomStatuses;
 import mindustry.type.StatusEffect;
 
 public class LCStatusEffects {
     public static StatusEffect
-    surger, broken, lastStand, restrained;
+    surger, broken, lastStand, desperation;
     public static void load(){
         broken = new StatusEffect("broken"){{
             damageMultiplier = speedMultiplier = reloadMultiplier = buildSpeedMultiplier = dragMultiplier = 0.5f;
@@ -27,7 +28,7 @@ public class LCStatusEffects {
 
         lastStand = new LCCustomStatuses("last-stand"){{
             lastStand = true;
-            lastStandDuration = 300f;
+            lastStandDuration = 5 * 60f;
             lastStandHealthPercentage = 0.2f;
 
             damageMultiplierOnTrigger = 3f;
@@ -35,6 +36,12 @@ public class LCStatusEffects {
             reloadMultiplierOnTrigger = 2.25f;
 
             permanent = true;
+        }};
+
+        desperation = new LCCustomStatuses("desperation"){{
+            lastStand = true;
+            lastStandDuration = 30 * 60f;
+            lastStandHealthPercentage = 0.05f;
         }};
 
         //Hidden

@@ -7,6 +7,11 @@ public class LCStats {
 
     public static final Stat
 
+
+
+    kelvin = new Stat("K"),
+    temperature = new Stat("temperature"),
+    temperatureCapacity = new Stat("Temperature Capacity"),
     lastStandDuration = new Stat("last-stand-duration"),
     lastStandActivationDrop = new Stat("last-stand-activation-drop"),
     lastStandActivationRise = new Stat("last-stand-activation-rise"),

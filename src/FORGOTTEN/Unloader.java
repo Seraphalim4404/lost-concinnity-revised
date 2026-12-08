@@ -1,6 +1,6 @@
 package FORGOTTEN;
 
-import FORGOTTEN.content.statuses.LCStatusEffects;
+import FORGOTTEN.content.LCStatusEffects;
 import arc.*;
 import arc.util.*;
 import mindustry.game.EventType.*;

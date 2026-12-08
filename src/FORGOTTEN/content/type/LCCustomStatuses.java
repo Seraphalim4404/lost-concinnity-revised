@@ -1,4 +1,4 @@
-package FORGOTTEN.content.statuses;
+package FORGOTTEN.content.type;
 
 
 import FORGOTTEN.content.misc.LCStats;
@@ -91,6 +91,7 @@ public class LCCustomStatuses extends StatusEffect {
 
             }
         }
+
         super.update(unit,entry);
     }
 
