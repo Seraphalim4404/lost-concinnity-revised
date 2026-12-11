@@ -1,6 +1,6 @@
-package FORGOTTEN;
+package FRAGMENT;
 
-import FORGOTTEN.content.LCStatusEffects;
+import FRAGMENT.content.LCStatusEffects;
 import arc.*;
 import arc.util.*;
 import mindustry.game.EventType.*;
