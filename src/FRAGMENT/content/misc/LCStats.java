@@ -1,4 +1,4 @@
-package FORGOTTEN.content.misc;
+package FRAGMENT.content.misc;
 
 import mindustry.world.meta.Stat;
 
@@ -9,9 +9,12 @@ public class LCStats {
 
 
 
-    kelvin = new Stat("K"),
+
+
+    acidityLevel = new Stat("acidity-level"),
+    energyCapacity = new Stat("energy-capacity"),
     temperature = new Stat("temperature"),
-    temperatureCapacity = new Stat("Temperature Capacity"),
+    temperatureCapacity = new Stat("temperature-capacity"),
     lastStandDuration = new Stat("last-stand-duration"),
     lastStandActivationDrop = new Stat("last-stand-activation-drop"),
     lastStandActivationRise = new Stat("last-stand-activation-rise"),

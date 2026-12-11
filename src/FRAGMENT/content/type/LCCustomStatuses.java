@@ -1,7 +1,7 @@
-package FORGOTTEN.content.type;
+package FRAGMENT.content.type;
 
 
-import FORGOTTEN.content.misc.LCStats;
+import FRAGMENT.content.misc.LCStats;
 import arc.struct.ObjectMap;
 import arc.util.Time;
 import mindustry.entities.units.StatusEntry;

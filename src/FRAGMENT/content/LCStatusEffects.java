@@ -1,6 +1,6 @@
-package FORGOTTEN.content;
+package FRAGMENT.content;
 
-import FORGOTTEN.content.type.LCCustomStatuses;
+import FRAGMENT.content.type.LCCustomStatuses;
 import mindustry.type.StatusEffect;
 
 public class LCStatusEffects {
