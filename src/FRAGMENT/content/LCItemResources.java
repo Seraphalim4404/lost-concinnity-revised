@@ -9,17 +9,17 @@ public class LCItemResources {
 
     public static void load() {
         lycite = new LCItem("lycite"){{
-            itemTemperature = 300f;
+            itemTemperature = 295f;
             itemTemperatureCapacity = 420f;
         }};
 
         myacine = new LCItem("myacine"){{
-           itemTemperature = 300f;
+           itemTemperature = 290f;
            itemTemperatureCapacity = 420f;
         }};
 
         lead = new LCItem("lead"){{
-            itemTemperature = 300f;
+            itemTemperature = 290f;
             itemTemperatureCapacity = 420f;
         }};
     }
